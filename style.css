@@ -1,4 +1,4 @@
-@font-face{font-family:B;src:url(/display.ttf);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:B;src:url(display.ttf);font-weight:200 800;font-stretch:75% 100%}
 *{box-sizing:border-box}body{margin:0;background:#fff;color:#0a0a0a;font:17px/1.65 -apple-system,"PingFang SC",system-ui,sans-serif}
 main,header,footer{max-width:720px;margin:0 auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;height:80px}
 .logo{font:800 24px B;font-stretch:75%;text-decoration:none;color:inherit;letter-spacing:-.01em}.logo i{color:#ff7acb;font-style:normal}
